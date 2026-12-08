@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -26,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -36,10 +38,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0142-linked-list-cycle-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |

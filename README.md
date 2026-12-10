@@ -103,6 +103,7 @@ For each problem, I aim to:
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0206-reverse-linked-list/) | Easy |
+| [0237-delete-node-in-a-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |

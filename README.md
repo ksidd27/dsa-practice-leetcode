@@ -82,6 +82,7 @@ For each problem, I aim to:
 | ------- | ------- |
 | [0905-sort-array-by-parity](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [3364-minimum-positive-sum-subarray](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -159,4 +160,12 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0148-sort-list/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3364-minimum-positive-sum-subarray](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 <!---LeetCode Topics End-->

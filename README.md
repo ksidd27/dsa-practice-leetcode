@@ -86,6 +86,7 @@ For each problem, I aim to:
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
@@ -102,6 +103,7 @@ For each problem, I aim to:
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0025-reverse-nodes-in-k-group](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |

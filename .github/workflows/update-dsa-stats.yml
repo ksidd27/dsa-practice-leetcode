@@ -6,8 +6,6 @@ on:
       - main
     paths:
       - '**/*.cpp'
-      - '**/README.md'
-      - 'README.md'
       - 'scripts/update_stats.py'
       - '.github/workflows/update-dsa-stats.yml'
   workflow_dispatch:
@@ -15,6 +13,8 @@ on:
 permissions:
   contents: write
 
+# Keep statistics runs in order. If several LeetHub commits arrive close
+# together, the latest run recalculates from the latest main branch.
 concurrency:
   group: update-dsa-readme-stats
   cancel-in-progress: false
@@ -33,18 +33,43 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Calculate problem statistics
-        run: python scripts/update_stats.py
-
-      - name: Commit updated README, if needed
+      - name: Recalculate and safely push README statistics
+        env:
+          MAX_ATTEMPTS: 5
         run: |
-          if git diff --quiet -- README.md; then
-            echo "README statistics are already current."
-            exit 0
-          fi
+          set -e
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: update DSA progress statistics [skip ci]"
-          git push
+
+          for attempt in $(seq 1 "$MAX_ATTEMPTS"); do
+            echo "Attempt $attempt of $MAX_ATTEMPTS"
+
+            # Start from the newest remote main branch. This also preserves
+            # any LeetHub topic-index or problem README commits that arrived
+            # after this workflow run was queued.
+            git fetch origin main:refs/remotes/origin/main
+            git reset --hard origin/main
+
+            python scripts/update_stats.py
+
+            if git diff --quiet -- README.md; then
+              echo "README statistics are already current."
+              exit 0
+            fi
+
+            git add README.md
+            git commit -m "chore: update DSA progress statistics [skip ci]"
+
+            # If LeetHub pushes during this run, retry from the newest main.
+            if git push origin HEAD:main; then
+              echo "README statistics updated successfully."
+              exit 0
+            fi
+
+            echo "Push was rejected because main changed during this run. Retrying..."
+            sleep 2
+          done
+
+          echo "Could not push README statistics after $MAX_ATTEMPTS attempts."
+          exit 1

@@ -17,7 +17,7 @@ The statistics below are calculated automatically from the LeetHub problem folde
 - **Medium** `9`   🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 - **Hard**   `1`   🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
-<sub>Last updated: 2026-12-19 15:29 UTC · Counts are calculated from problem folders containing a `.cpp` solution and a `README.md`.</sub>
+<sub>Last updated: 2026-12-19 17:14 UTC · Counts are calculated from problem folders containing a `.cpp` solution and a `README.md`.</sub>
 <!-- DSA-STATS:END -->
 
 **Primary language:** C++  

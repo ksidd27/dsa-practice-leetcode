@@ -11,13 +11,13 @@ The statistics below are calculated automatically from the LeetHub problem folde
 <!-- DSA-STATS:START -->
 | **Total solved** | **Easy** | **Medium** | **Hard** |
 |:---:|:---:|:---:|:---:|
-| **21** | **11** | **9** | **1** |
+| **22** | **11** | **10** | **1** |
 
 - **Easy**   `11`   🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
-- **Medium** `9`   🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
+- **Medium** `10`   🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 - **Hard**   `1`   🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
-<sub>Last updated: 2026-12-19 17:14 UTC · Counts are calculated from problem folders containing a `.cpp` solution and a `README.md`.</sub>
+<sub>Last updated: 2026-12-20 20:20 UTC · Counts are calculated from problem folders containing a `.cpp` solution and a `README.md`.</sub>
 <!-- DSA-STATS:END -->
 
 **Primary language:** C++  

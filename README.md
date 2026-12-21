@@ -149,6 +149,7 @@ For each problem, I aim to:
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
@@ -179,9 +180,14 @@ For each problem, I aim to:
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2181-merge-nodes-in-between-zeros](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->

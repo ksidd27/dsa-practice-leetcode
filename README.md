@@ -152,6 +152,7 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [0155-min-stack](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
@@ -193,4 +194,8 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->

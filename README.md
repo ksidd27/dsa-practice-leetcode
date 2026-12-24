@@ -80,6 +80,7 @@ For each problem, I aim to:
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0905-sort-array-by-parity](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -153,6 +154,7 @@ For each problem, I aim to:
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0155-min-stack](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -160,6 +162,7 @@ For each problem, I aim to:
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -205,4 +208,8 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 <!---LeetCode Topics End-->

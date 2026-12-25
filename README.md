@@ -159,6 +159,7 @@ For each problem, I aim to:
 | [0234-palindrome-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -190,6 +191,7 @@ For each problem, I aim to:
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |

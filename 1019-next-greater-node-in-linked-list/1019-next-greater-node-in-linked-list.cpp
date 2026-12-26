@@ -11,6 +11,35 @@
 class Solution {
 public:
     vector<int> nextLargerNodes(ListNode* head) {
+        
+        // using stack
+        vector<int> ll;
+        while(head){
+            ll.push_back(head->val);
+            head = head->next;
+        }
+
+        stack<int> st;
+
+        for(int i=0; i<ll.size(); i++){
+
+            while(!st.empty() && ll[i] > ll[st.top()]){
+                //ith element is the next greater element index present in stack 
+                int lil = st.top();
+                st.pop();
+                ll[lil] = ll[i];
+            }
+            st.push(i);
+        }
+        while(!st.empty()){
+            ll[st.top()] = 0;
+            st.pop();
+        }
+
+        return ll;
+
+        
+        /* // iterative way
         vector<int> ans;
 
         ListNode* temp = head;
@@ -41,7 +70,6 @@ public:
             }
         }
         return ans;
-
-
+        */
     }
 };

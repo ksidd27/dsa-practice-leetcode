@@ -158,12 +158,14 @@ For each problem, I aim to:
 | [0155-min-stack](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [0901-online-stock-span](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0901-online-stock-span/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0901-online-stock-span](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0901-online-stock-span/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -206,6 +208,7 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0155-min-stack/) | Medium |
+| [0901-online-stock-span](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,4 +217,8 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->

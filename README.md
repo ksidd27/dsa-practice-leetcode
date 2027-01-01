@@ -89,6 +89,7 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0061-rotate-list](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0141-linked-list-cycle/) | Easy |
@@ -192,6 +193,7 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -221,4 +223,20 @@ For each problem, I aim to:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0901-online-stock-span/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Boyer–Moore String-Search Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ksidd27/dsa-practice-leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
